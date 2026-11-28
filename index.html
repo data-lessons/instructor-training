@@ -1,0 +1,1207 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="last-modified" content="2022-01-27 15:13:18 +0000">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- meta "search-domain" used for google site search function google_search() -->
+    <meta name="search-domain" value="https://data-lessons.github.io/instructor-training">
+    <link rel="stylesheet" type="text/css" href="./assets/css/bootstrap.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/bootstrap-theme.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/lesson.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/syntax.css" />
+
+    
+
+
+
+    <!-- Favicons for everyone -->
+    <link rel="apple-touch-icon-precomposed" sizes="57x57" href="./assets/favicons/cp/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="./assets/favicons/cp/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="./assets/favicons/cp/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="./assets/favicons/cp/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="60x60" href="./assets/favicons/cp/apple-touch-icon-60x60.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="120x120" href="./assets/favicons/cp/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="76x76" href="./assets/favicons/cp/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="./assets/favicons/cp/apple-touch-icon-152x152.png" />
+    <link rel="icon" type="image/png" href="./assets/favicons/cp/favicon-196x196.png" sizes="196x196" />
+    <link rel="icon" type="image/png" href="./assets/favicons/cp/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/png" href="./assets/favicons/cp/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="./assets/favicons/cp/favicon-16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="./assets/favicons/cp/favicon-128.png" sizes="128x128" />
+    <meta name="application-name" content="The Carpentries - Instructor Training"/>
+    <meta name="msapplication-TileColor" content="#FFFFFF" />
+    <meta name="msapplication-TileImage" content="./assets/favicons/cp/mstile-144x144.png" />
+    <meta name="msapplication-square70x70logo" content="./assets/favicons/cp/mstile-70x70.png" />
+    <meta name="msapplication-square150x150logo" content="./assets/favicons/cp/mstile-150x150.png" />
+    <meta name="msapplication-wide310x150logo" content="./assets/favicons/cp/mstile-310x150.png" />
+    <meta name="msapplication-square310x310logo" content="./assets/favicons/cp/mstile-310x310.png" />
+
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js does not work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+	<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+      <title>
+  Note: This version of the Instructor Training curriculum is used during update periods for testing only and is not maintained or synced with our primary repository at other times. For the main version of our Instructor Training curriculum please visit https://carpentries.github.io/instructor-training/. &ndash; Instructor Training
+  </title>
+
+    <meta property="og:url" content=".//" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Note: This version of the Instructor Training curriculum is used during update periods for testing only and is not maintained or synced with our primary repository at other times. For the main version of our Instructor Training curriculum please visit https://carpentries.github.io/instructor-training/." />
+<meta property="og:description" content="Lesson episode summary - keypoints?" />
+<meta property="og:image" content="http://christinalk.github.io/instructor-training/assets/img/swc-icon-blue.svg" />
+
+  </head>
+  <body>
+
+    
+
+
+
+    <div class="container">
+      
+
+
+
+
+
+
+<nav class="navbar navbar-default">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+      
+      
+      <a href="https://carpentries.org/" class="pull-left">
+        <img class="navbar-logo" src="./assets/img/cp-logo-blue.svg" alt="The Carpentries logo" />
+      </a>
+      
+
+      
+      <a class="navbar-brand" href="./">Home</a>
+
+    </div>
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+
+	
+        <li><a href="./CODE_OF_CONDUCT.html">Code of Conduct</a></li>
+
+        
+	
+        <li><a href="./setup.html">Setup</a></li>
+
+        
+        <li class="dropdown">
+          <a href="./" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Episodes <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            
+            <li><a href="./01-welcome/index.html">Welcome</a></li>
+            
+            <li><a href="./02-practice-learning/index.html">Building Skill With Practice</a></li>
+            
+            <li><a href="./03-coffee/index.html">Morning Break</a></li>
+            
+            <li><a href="./04-expertise/index.html">Expertise and Instruction</a></li>
+            
+            <li><a href="./05-memory/index.html">Memory and Cognitive Load</a></li>
+            
+            <li><a href="./06-feedback/index.html">Building Skill With Feedback</a></li>
+            
+            <li><a href="./07-lunch/index.html">End First Half Day</a></li>
+            
+            <li><a href="./08-motivation/index.html">Motivation and Demotivation</a></li>
+            
+            <li><a href="./09-eia/index.html">Equity, Inclusion, and Accessibility</a></li>
+            
+            <li><a href="./10-coffee/index.html">Afternoon Break</a></li>
+            
+            <li><a href="./11-practice-teaching/index.html">Teaching is a Skill</a></li>
+            
+            <li><a href="./12-homework/index.html">Wrap-Up and Homework</a></li>
+            
+            <li><a href="./13-second-welcome/index.html">Welcome Back</a></li>
+            
+            <li><a href="./14-checkout/index.html">Getting Started on Instructor Certification</a></li>
+            
+            <li><a href="./15-carpentries/index.html">The Carpentries: How We Operate</a></li>
+            
+            <li><a href="./16-coffee/index.html">Morning Break</a></li>
+            
+            <li><a href="./17-live/index.html">Live Coding is a Skill</a></li>
+            
+            <li><a href="./18-preparation/index.html">Preparing to Teach</a></li>
+            
+            <li><a href="./19-lunch/index.html">End Third Half Day</a></li>
+            
+            <li><a href="./20-performance/index.html">More Practice Live Coding</a></li>
+            
+            <li><a href="./21-management/index.html">Working With Your Team</a></li>
+            
+            <li><a href="./22-coffee/index.html">Afternoon Break</a></li>
+            
+            <li><a href="./23-introductions/index.html">Launches and Landings</a></li>
+            
+            <li><a href="./24-practices/index.html">Putting It Together</a></li>
+            
+            <li><a href="./25-wrap-up/index.html">Wrapping Up</a></li>
+            
+	    <li role="separator" class="divider"></li>
+            <li><a href="./aio/index.html">All in one page (Beta)</a></li>
+          </ul>
+        </li>
+	
+
+	
+	
+        <li class="dropdown">
+          <a href="./" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Extras <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            <li><a href="./reference.html">Reference</a></li>
+            
+
+            
+
+               <li><a href="./about/index.html">About</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./additional_exercises/index.html">Additional Exercises</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./checkout/index.html">Checkout Instructions</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./demo_lessons/index.html">Suggested Lessons for Teaching Demonstrations</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./demos_rubric/index.html">Suggested Rubric for Teaching Demonstrations</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./etherpad/index.html">Etherpad Template</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./figures/index.html">Figures</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./fromthelearners/index.html">From the Learners</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./glossary/index.html">Glossary</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./guide/index.html">Trainer Notes</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./icebreakers/index.html">Icebreakers</a></li>
+
+            
+
+            
+
+            
+
+               <li><a href="./members/index.html">Information for Member Organizations</a></li>
+
+            
+
+            
+
+            
+
+            
+
+            
+
+               <li><a href="./training_calendar/index.html">Instructor Training Calendar</a></li>
+
+            
+
+            
+          </ul>
+        </li>
+	
+
+	
+        <li><a href="./LICENSE.html">License</a></li>
+	
+	<li><a href="https://github.com/data-lessons/instructor-training/edit/gh-pages/index.md" data-checker-ignore>Improve this page <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span></a></li>
+	
+      </ul>
+      <form class="navbar-form navbar-right" role="search" id="search" onsubmit="google_search(); return false;">
+        <div class="form-group">
+          <input type="text" id="google-search" placeholder="Search..." aria-label="Google site search">
+        </div>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h1 class="maintitle"><a href="./">Instructor Training</a>: Note: This version of the Instructor Training curriculum is used during update periods for testing only and is not maintained or synced with our primary repository at other times. For the main version of our Instructor Training curriculum please visit https://carpentries.github.io/instructor-training/.</h1>
+
+<article>
+  <h2 id="note-this-version-of-the-instructor-training-curriculum-is-used-during-update-periods-for-testing-only-and-is-not-maintained-or-synced-with-our-primary-repository-at-other-times-for-the-main-version-of-our-instructor-training-curriculum-please-visit-httpscarpentriesgithubioinstructor-training">Note: This version of the Instructor Training curriculum is used during update periods for testing only and is not maintained or synced with our primary repository at other times. For the main version of our Instructor Training curriculum please visit <a href="https://carpentries.github.io/instructor-training/">https://carpentries.github.io/instructor-training/</a>.</h2>
+
+<p>Welcome to The Carpentries Instructor Training curriculum! Originally released in 2016, this resource is collaboratively maintained and taught by The Carpentries Instructor Trainer community. Minor changes occur routinely; major updates are chronicled in our release history.</p>
+
+<p>Carpentries Instructor Training has the following goals:</p>
+<ul>
+  <li>Introduce you to evidence-based teaching practices.</li>
+  <li>Teach you how to create a positive environment for learners at your workshops.</li>
+  <li>Provide opportunities for you to practice and build your teaching skills.</li>
+  <li>Help you become integrated into the <a href="[Carpentries](https://carpentries.org/)">Carpentries</a> community.</li>
+  <li>Prepare you to use these teaching skills in teaching <a href="https://carpentries.org/workshops/">Carpentries workshops</a>.</li>
+</ul>
+
+<p>Because we have only limited time, some things are beyond the scope of this training. We will not be learning:</p>
+<ul>
+  <li>How to program in R or Python, use Git or SQL, or any of the other topics taught in Data Carpentry, Library Carpentry, or Software Carpentry workshops.</li>
+  <li>How to create your own lessons from scratch (although you will have a good start on the principles behind that sort of work if you are inspired to learn more).</li>
+</ul>
+
+<p>If you would like to attend Instructor Training, please visit the <a href="https://carpentries.org/become-instructor/">Become an Instructor page</a> on 
+The Carpentries website for details on admission.</p>
+
+<p>Instructor Training events are hands-on throughout: short lessons alternate with individual 
+and group practical exercises, including practice teaching sessions. Those who attend the 
+full training and all three checkout steps will be certified as a Carpentries Instructor 
+and will be eligible to teach <a href="http://datacarpentry.org/">Data Carpentry</a>, <a href="https://librarycarpentry.org/">Library Carpentry</a>, 
+and <a href="https://software-carpentry.org/">Software Carpentry</a> workshops throughout our global community.</p>
+<ul>
+  <li>All participants are required to abide by our <a href="https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html">Code of Conduct</a>.</li>
+  <li>There are no specific prerequisites for this training, but participants will benefit from having attended a Data Carpentry, Software Carpentry, or Library Carpentry workshop either as learner or helper so that they are familiar with our teaching techniques and the style of our workshops.</li>
+  <li>Participants are not required to have any specific programming skills (though they should know enough about the subjects of one or more of our lessons to be able to teach them).
+An Instructor Training event is the first step towards certification as a Carpentries Instructor. For more details on the other 3 steps, see the <a href="https://data-lessons.github.io/instructor-training/checkout/index.html">Checkout Instructions page</a> on this site.</li>
+</ul>
+
+<p>Feedback on these materials is welcome as an <a href="https://github.com/data-lessons/instructor-training/issues">issue</a> on the GitHub repository that hosts this site.</p>
+
+<p><strong>These materials are freely available under a <a href="./LICENSE.html">Creative Commons license</a>.</strong></p>
+
+<p><strong>Note: The schedule below describes an approximate layout for a 2-full-day training. Please contact your Instructor Trainers if you have questions about the schedule for your specific training event.</strong></p>
+
+
+</article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+<div class="syllabus">
+  <h2 id="schedule">Sample Schedule</h2>
+
+  
+  
+  
+    
+    
+  
+
+  <table class="table table-striped">
+  <tr>
+    <td class="col-md-1"></td>
+    <td class="col-md-1"></td>
+    <td class="col-md-3"><a href="./setup.html">Preparing for Training and Certification</a></td>
+    <td class="col-md-7">Things to know and do before your event</td>
+  </tr>
+  
+    
+     
+      
+      
+       
+    
+    
+    
+    <tr>
+      <td class="col-md-1">Day 1</td>
+      <td class="col-md-1">09:00</td>
+      <td class="col-md-3">
+        
+	1. <a href="./01-welcome/index.html">Welcome</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              What is The Carpentries and how do we approach teaching?
+
+              
+              <br/>
+              
+            
+              What should you expect from this workshop?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">09:30</td>
+      <td class="col-md-3">
+        
+	2. <a href="./02-practice-learning/index.html">Building Skill With Practice</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              How do people learn?
+
+              
+              <br/>
+              
+            
+              Who is a typical Carpentries learner?
+
+              
+              <br/>
+              
+            
+              How can we help novices become competent practitioners?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">10:30</td>
+      <td class="col-md-3">
+        
+	3. <a href="./03-coffee/index.html">Morning Break</a>
+      </td>
+      <td class="col-md-7">
+        
+          Break
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">10:45</td>
+      <td class="col-md-3">
+        
+	4. <a href="./04-expertise/index.html">Expertise and Instruction</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              Does subject expertise make someone a great teacher?
+
+              
+              <br/>
+              
+            
+              How are we (as Instructors) different from our learners and how does this impact our teaching?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">11:30</td>
+      <td class="col-md-3">
+        
+	5. <a href="./05-memory/index.html">Memory and Cognitive Load</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              What is cognitive load and how does it affect learning?
+
+              
+              <br/>
+              
+            
+              How can we design instruction to work with, rather than against, memory constraints?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">12:15</td>
+      <td class="col-md-3">
+        
+	6. <a href="./06-feedback/index.html">Building Skill With Feedback</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              How can I get feedback from learners?
+
+              
+              <br/>
+              
+            
+              How can I use this feedback to improve my teaching?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">12:35</td>
+      <td class="col-md-3">
+        
+	7. <a href="./07-lunch/index.html">End First Half Day</a>
+      </td>
+      <td class="col-md-7">
+        
+          Break
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">13:35</td>
+      <td class="col-md-3">
+        
+	8. <a href="./08-motivation/index.html">Motivation and Demotivation</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              Why is motivation important?
+
+              
+              <br/>
+              
+            
+              How can we create a motivating environment for learners?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">14:35</td>
+      <td class="col-md-3">
+        
+	9. <a href="./09-eia/index.html">Equity, Inclusion, and Accessibility</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              Why are equity, inclusion, and accessibility important?
+
+              
+              <br/>
+              
+            
+              What can I do enhance equity, inclusion, and accessibility in my workshop?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">15:15</td>
+      <td class="col-md-3">
+        
+	10. <a href="./10-coffee/index.html">Afternoon Break</a>
+      </td>
+      <td class="col-md-7">
+        
+          Break
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">15:30</td>
+      <td class="col-md-3">
+        
+	11. <a href="./11-practice-teaching/index.html">Teaching is a Skill</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              How can I improve my teaching?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">16:30</td>
+      <td class="col-md-3">
+        
+	12. <a href="./12-homework/index.html">Wrap-Up and Homework</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              What have we learned so far?
+
+              
+              <br/>
+              
+            
+              What needs to be done to prepare for the next part of the workshop?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+     
+      
+       
+        
+        
+        <tr>
+          <td class="col-md-1"></td>
+          <td class="col-md-1">16:50</td>
+          <td class="col-md-3">Finish</td>
+          <td class="col-md-7"></td>
+        </tr>
+      
+       
+    
+    
+    
+    <tr>
+      <td class="col-md-1">Day 2</td>
+      <td class="col-md-1">09:00</td>
+      <td class="col-md-3">
+        
+	13. <a href="./13-second-welcome/index.html">Welcome Back</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              What have we learned so far?
+
+              
+              <br/>
+              
+            
+              What will we focus on today?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">09:10</td>
+      <td class="col-md-3">
+        
+	14. <a href="./14-checkout/index.html">Getting Started on Instructor Certification</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              What do I need to do to finish certifying as a Carpentries Instructor?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">09:40</td>
+      <td class="col-md-3">
+        
+	15. <a href="./15-carpentries/index.html">The Carpentries: How We Operate</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              How is The Carpentries organised and run?
+
+              
+              <br/>
+              
+            
+              What is the difference between SWC, DC, and LC workshops?
+
+              
+              <br/>
+              
+            
+              How do you run a Carpentries workshop?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">10:25</td>
+      <td class="col-md-3">
+        
+	16. <a href="./16-coffee/index.html">Morning Break</a>
+      </td>
+      <td class="col-md-7">
+        
+          Break
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">10:40</td>
+      <td class="col-md-3">
+        
+	17. <a href="./17-live/index.html">Live Coding is a Skill</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              Why do we teach programming using participatory live coding?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">11:45</td>
+      <td class="col-md-3">
+        
+	18. <a href="./18-preparation/index.html">Preparing to Teach</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              How should I prepare to teach?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">12:30</td>
+      <td class="col-md-3">
+        
+	19. <a href="./19-lunch/index.html">End Third Half Day</a>
+      </td>
+      <td class="col-md-7">
+        
+          Break
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">13:30</td>
+      <td class="col-md-3">
+        
+	20. <a href="./20-performance/index.html">More Practice Live Coding</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              How did you change your teaching in response to feedback?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">14:15</td>
+      <td class="col-md-3">
+        
+	21. <a href="./21-management/index.html">Working With Your Team</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              What are the challenges of managing a heterogeneous classroom?
+
+              
+              <br/>
+              
+            
+              What should we do if there is a Code of Conduct violation?
+
+              
+              <br/>
+              
+            
+              What does it mean to be a co-Instructor?
+
+              
+              <br/>
+              
+            
+              How does an instructional team prepare for a workshop?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">15:25</td>
+      <td class="col-md-3">
+        
+	22. <a href="./22-coffee/index.html">Afternoon Break</a>
+      </td>
+      <td class="col-md-7">
+        
+          Break
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">15:40</td>
+      <td class="col-md-3">
+        
+	23. <a href="./23-introductions/index.html">Launches and Landings</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              How do you actually start a workshop?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">16:20</td>
+      <td class="col-md-3">
+        
+	24. <a href="./24-practices/index.html">Putting It Together</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              How are the teaching practices we have learned used in our workshops?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+    
+    
+    
+    
+    <tr>
+      <td class="col-md-1"></td>
+      <td class="col-md-1">16:40</td>
+      <td class="col-md-3">
+        
+	25. <a href="./25-wrap-up/index.html">Wrapping Up</a>
+      </td>
+      <td class="col-md-7">
+        
+          
+            
+              What can we improve in this training?
+
+              
+            
+          
+        
+      </td>
+    </tr>
+    
+  
+  
+  
+  
+  <tr>
+    <td class="col-md-1"></td>
+    <td class="col-md-1">16:50</td>
+    <td class="col-md-3">Post-training survey</td>
+    <td class="col-md-7">Please ask your Trainer for a custom link to your post-training survey at the end of the course.</td>
+  </tr>
+  
+  
+  
+  <tr>
+    <td class="col-md-1"></td>
+    <td class="col-md-1">17:05</td>
+    <td class="col-md-3">Finish</td>
+    <td class="col-md-7"></td>
+  </tr>
+  </table>
+
+  <p>
+    The actual schedule may vary slightly depending on the topics and exercises chosen by the instructor.
+  </p>
+
+</div>
+
+
+      
+      
+
+
+
+
+
+
+<footer>
+  <div class="row">
+    <div class="col-md-6 copyright" align="left">
+	
+	Licensed under <a href="">CC-BY 4.0</a> 2018–2022
+	by <a href="https://carpentries.org/">The Carpentries</a>
+	
+    </div>
+    <div class="col-md-6 help-links" align="right">
+	
+	<a href="https://github.com/data-lessons/instructor-training/edit/gh-pages/index.md" data-checker-ignore>Edit on GitHub</a>
+	
+	/
+	<a href="https://github.com/data-lessons/instructor-training/blob/gh-pages/CONTRIBUTING.md" data-checker-ignore>Contributing</a>
+	/
+	<a href="https://github.com/data-lessons/instructor-training/">Source</a>
+	/
+	<a href="https://github.com/data-lessons/instructor-training/blob/gh-pages/CITATION" data-checker-ignore>Cite</a>
+	/
+	<a href="mailto:checkout@carpentries.org">Contact</a>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-12" align="center">
+      Using <a href="https://github.com/carpentries/styles/">The Carpentries style</a>
+      version <a href="https://github.com/carpentries/styles/releases/tag/v9.5.3">9.5.3</a>.
+    </div>
+  </div>
+</footer>
+
+      
+    </div>
+    
+<script src="./assets/js/jquery.min.js"></script>
+<script src="./assets/js/bootstrap.min.js"></script>
+<script src="./assets/js/lesson.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-37305346-2', 'auto');
+  ga('send', 'pageview');
+</script>
+
+  </body>
+</html>

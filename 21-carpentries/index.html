@@ -1,0 +1,550 @@
+
+
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="last-modified" content="2018-11-12 18:47:17 +0000">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- meta "search-domain" used for google site search function google_search() -->
+    <meta name="search-domain" value="https://data-lessons.github.io/instructor-training">
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap.css" />
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap-theme.css" />
+    <link rel="stylesheet" type="text/css" href="../assets/css/lesson.css" />
+    <link rel="stylesheet" type="text/css" href="../assets/css/syntax.css" />
+
+    
+
+
+
+    <!-- Favicons for everyone -->
+    <link rel="apple-touch-icon-precomposed" sizes="57x57" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="60x60" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-60x60.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="76x76" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-152x152.png" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-196x196.png" sizes="196x196" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-128.png" sizes="128x128" />
+    <meta name="application-name" content="The Carpentries - Instructor Training"/>
+    <meta name="msapplication-TileColor" content="#FFFFFF" />
+    <meta name="msapplication-TileImage" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-144x144.png" />
+    <meta name="msapplication-square70x70logo" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-70x70.png" />
+    <meta name="msapplication-square150x150logo" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-150x150.png" />
+    <meta name="msapplication-wide310x150logo" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-310x150.png" />
+    <meta name="msapplication-square310x310logo" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-310x310.png" />
+
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+	<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+    <title>Instructor Training: The Carpentries: How We Operate</title>
+    
+    <meta property="og:url" content="..//21-carpentries/index.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="The Carpentries: How We Operate" />
+<meta property="og:description" content="Lesson episode summary - keypoints?" />
+<meta property="og:image" content="http://christinalk.github.io/instructor-training/assets/img/swc-icon-blue.svg" />
+
+  </head>
+  <body>
+    <div class="container">
+      
+<nav class="navbar navbar-default">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+      
+      
+      <a href="https://carpentries.org/" class="pull-left">
+        <img class="navbar-logo" src="../assets/img/cp-logo-blue.svg" alt="The Carpentries logo" />
+      </a>
+      
+
+      
+      <a class="navbar-brand" href="../">Home</a>
+
+    </div>
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+
+	
+        <li><a href="../CODE_OF_CONDUCT.html">Code of Conduct</a></li>
+
+        
+	
+        <li><a href="../setup.html">Setup</a></li>
+
+        
+        <li class="dropdown">
+          <a href="../" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Episodes <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            
+            <li><a href="../01-welcome/index.html">Welcome</a></li>
+            
+            <li><a href="../02-practice-learning/index.html">Building Skill With Practice</a></li>
+            
+            <li><a href="../03-expertise/index.html">Expertise and Instruction</a></li>
+            
+            <li><a href="../04-coffee/index.html">Morning Coffee</a></li>
+            
+            <li><a href="../05-memory/index.html">Memory and Cognitive Load</a></li>
+            
+            <li><a href="../06-feedback/index.html">Building Skill With Feedback</a></li>
+            
+            <li><a href="../07-lunch/index.html">Lunch</a></li>
+            
+            <li><a href="../08-motivation/index.html">Motivation and Demotivation</a></li>
+            
+            <li><a href="../09-mindset/index.html">Mindset</a></li>
+            
+            <li><a href="../10-coffee/index.html">Afternoon Coffee</a></li>
+            
+            <li><a href="../11-practice-teaching/index.html">Teaching is a Skill</a></li>
+            
+            <li><a href="../12-homework/index.html">Wrap-Up and Homework for Tomorrow</a></li>
+            
+            <li><a href="../13-second-welcome/index.html">Welcome Back</a></li>
+            
+            <li><a href="../14-live/index.html">Live Coding is a Skill</a></li>
+            
+            <li><a href="../15-lesson-study/index.html">Preparing to Teach</a></li>
+            
+            <li><a href="../16-coffee/index.html">Morning Coffee</a></li>
+            
+            <li><a href="../17-performance/index.html">More Practice Live Coding</a></li>
+            
+            <li><a href="../18-management/index.html">Managing a Diverse Classroom</a></li>
+            
+            <li><a href="../19-lunch/index.html">Lunch</a></li>
+            
+            <li><a href="../20-checkout/index.html">Checkout Process</a></li>
+            
+            <li><a href="../21-carpentries/index.html">The Carpentries: How We Operate</a></li>
+            
+            <li><a href="../22-coffee/index.html">Afternoon Coffee</a></li>
+            
+            <li><a href="../23-introductions/index.html">Workshop Introductions</a></li>
+            
+            <li><a href="../24-practices/index.html">Putting It Together</a></li>
+            
+            <li><a href="../25-wrap-up/index.html">Wrapping Up</a></li>
+            
+	    <li role="separator" class="divider"></li>
+            <li><a href="../aio.html">All in one page (Beta)</a></li>
+          </ul>
+        </li>
+	
+
+	
+	
+        <li class="dropdown">
+          <a href="../" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Extras <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            <li><a href="../reference.html">Reference</a></li>
+            
+            <li><a href="../about/index.html">About</a></li>
+            
+            <li><a href="../checkout/index.html">Checkout Procedure</a></li>
+            
+            <li><a href="../demos_rubric/index.html">Suggested Rubric for Teaching Demonstrations</a></li>
+            
+            <li><a href="../figures/index.html">Figures</a></li>
+            
+            <li><a href="../glossary/index.html">Glossary</a></li>
+            
+            <li><a href="../guide/index.html">Instructor Notes</a></li>
+            
+            <li><a href="../icebreakers/index.html">Icebreakers</a></li>
+            
+            <li><a href="../members/index.html">Information for Member Organizations</a></li>
+            
+            <li><a href="../confirmation/">Registration Confirmation Page</a></li>
+            
+            <li><a href="../training_calendar/index.html">Instructor Training Calendar for Carpentries Members</a></li>
+            
+          </ul>
+        </li>
+	
+
+	
+        <li><a href="../LICENSE.html">License</a></li>
+	
+	<li><a href="https://github.com/data-lessons/instructor-training/edit/gh-pages/_episodes/21-carpentries.md">Improve this page <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span></a></li>
+	
+      </ul>
+      <form class="navbar-form navbar-right" role="search" id="search" onsubmit="google_search(); return false;">
+        <div class="form-group">
+          <input type="text" id="google-search" placeholder="Search..." aria-label="Google site search">
+        </div>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<div class="row">
+  <div class="col-xs-1">
+    <h3 class="text-left">
+      
+      <a href="../20-checkout/index.html"><span class="glyphicon glyphicon-menu-left" aria-hidden="true"></span><span class="sr-only">previous episode</span></a>
+      
+    </h3>
+  </div>
+  <div class="col-xs-10">
+    
+    <h3 class="maintitle"><a href="../">Instructor Training</a></h3>
+    
+  </div>
+  <div class="col-xs-1">
+    <h3 class="text-right">
+      
+      <a href="../22-coffee/index.html"><span class="glyphicon glyphicon-menu-right" aria-hidden="true"></span><span class="sr-only">next episode</span></a>
+      
+    </h3>
+  </div>
+</div>
+
+<article>
+<div class="row">
+  <div class="col-md-1">
+  </div>
+  <div class="col-md-10">
+    <h1 class="maintitle">The Carpentries: How We Operate</h1>
+  </div>
+  <div class="col-md-1">
+  </div>
+</div>
+
+
+<blockquote class="objectives">
+  <h2>Overview</h2>
+
+  <div class="row">
+    <div class="col-md-3">
+      <strong>Teaching:</strong> 30 min
+      <br/>
+      <strong>Exercises:</strong> 45 min
+    </div>
+    <div class="col-md-9">
+      <strong>Questions</strong>
+      <ul>
+	
+	<li><p>How are Software, Data, and Library Carpentry organized and run?</p>
+</li>
+	
+      </ul>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+    </div>
+    <div class="col-md-9">
+      <strong>Objectives</strong>
+      <ul>
+	
+	<li><p>Get connected with the Carpentry community.</p>
+</li>
+	
+	<li><p>Describe where you can go to get information on running a workshop.</p>
+</li>
+	
+      </ul>
+    </div>
+  </div>
+
+</blockquote>
+
+<p>In becoming a Carpentry instructor,
+you are also becoming part of a community of like-minded volunteers.
+This section provides some background on both projects and information
+about how you can get involved.</p>
+
+<h2 id="history">History</h2>
+
+<p><a href="https://software-carpentry.org">Software Carpentry</a> was founded in 1998 and
+<a href="http://datacarpentry.org">Data Carpentry</a> was founded in 2013. You can learn more about the history
+and goals of each project by reading
+“<a href="https://f1000research.com/articles/3-62/v2">Software Carpentry: Lessons Learned</a>” and
+“<a href="http://ijdc.net/index.php/ijdc/article/view/10.1.135">Data Carpentry: Workshops to Increase Data Literacy for Researchers</a>”.</p>
+
+<ul>
+  <li>Both focus on computational skills.</li>
+  <li>Both run two-day workshops taught by volunteer instructors.</li>
+  <li>Both strive to fill gaps in current training for researchers.</li>
+</ul>
+
+<p>However, they differ in their content and intended audience.
+Data Carpentry workshops focus on best practices surrounding data.
+Its learners are not people who want to learn about coding,
+but rather those who have a lot of data and don’t know what to do with it.</p>
+
+<p>Data Carpentry workshops:</p>
+
+<ul>
+  <li>are aimed at pure novices,</li>
+  <li>are domain-specific, and</li>
+  <li>present a full curriculum centered around a single data set.</li>
+</ul>
+
+<p>Software Carpentry workshops are:</p>
+
+<ul>
+  <li>intended for people who need to program more effectively to solve their
+computational challenges,</li>
+  <li>not domain-specific, and</li>
+  <li>modular—each Software Carpentry lesson is standalone.</li>
+</ul>
+
+<p><img src="../fig/SWCvsDC.png" alt="Software Carpentry and Data Carpentry Comparison" /></p>
+
+<p>In February 2017, Software and Data Carpentry began to discuss merging the two projects. Software and Data
+Carpentry formed an umbrella project (“The Carpentries”), with a shared governance,
+community structure, and policies in January, 2018. Each project maintains its own curricular materials.</p>
+
+<h2 id="the-carpentry-community">The Carpentry Community</h2>
+
+<p>The Carpentries works to help institutions and individuals spread skills for data analysis, computational thinking, and research software development through building local and global communities of practice. Our community depends on individuals like you who are passionate about expanding these communities of practice through inclusive and evidence-based instructional practices, and can contribute your perspective and expertise to continually refine our instructional materials and practices.  A full description of the breadth and diversity of community member roles, an overview of the Carpentries’ various social media channels, a calendar of future community events, and descriptions of mailing lists used by the community can be found <a href="http://static.carpentries.org/community/">here on the Carpentries website</a> and also on the <a href="https://carpentries.org/connect/">getting connected page</a>.</p>
+
+<blockquote class="challenge">
+  <h2 id="participating-in-the-carpentries--whats-your-role">Participating in the Carpentries – What’s Your Role?</h2>
+
+  <p>If you are at an in-person training, your instructor will hand out paper copies of a worksheet. If you are at an online training, you can get a <a href="../files/handouts/Carpentries_roles_worksheet_v2.pdf">digital copy here</a>.</p>
+
+  <p>Take a moment to review member community roles on the <a href="http://static.carpentries.org/community/">Carpentries’ community website</a>. Working on your own, match up the roles with the descriptions. When you are done, think about the question at the bottom of the worksheet about what roles you might play, and enter your thoughts in the etherpad.
+This exercise should take about 10 minutes.</p>
+</blockquote>
+
+<blockquote class="challenge">
+  <h2 id="get-connected">Get Connected</h2>
+
+  <p>Take a couple of minutes to sign up for the Carpentry discussion channels you want to stay involved with.</p>
+</blockquote>
+
+<h2 id="how-a-workshop-works">How a Workshop Works</h2>
+
+<p>There are two types of Carpentry workshops: self-organized and centrally-organized.
+For a centrally-organized workshop, Carpentry staff takes care of organization and administration
+such as finding instructors and handling workshop registration. For a self-organized workshop,
+all of these details are handled by the instructors or organization hosting the event.</p>
+
+<p>If you would like to host a Software Carpentry workshop at
+your institution, information can be found on the <a href="https://software-carpentry.org/workshops/request/">request a Software Carpentry workshop</a> page.</p>
+
+<p>If you would like to host a Data Carpentry workshop at your
+institution, visit <a href="http://www.datacarpentry.org/workshops-host/">Data Carpentry centrally-organized workshops</a> and <a href="http://www.datacarpentry.org/self-organized-workshops/">Data Carpentry self-organized workshops</a>.</p>
+
+<p>Policies related to instructor training and workshops for both Software Carpentry and
+Data Carpentry can be found in <a href="https://github.com/carpentries/policies">the policies repository</a>. Please
+be sure to read through the <a href="https://github.com/carpentries/policies/blob/master/instructor-no-show-policy.md">instructor no-show policy</a> before signing up for your first workshop.</p>
+
+<h3 id="materials">Materials</h3>
+
+<p>All of Software Carpentry and Data Carpentry’s lessons materials are freely available
+under a permissive <a href="../LICENSE">open license</a>.
+You may use them whenever and however you want,
+provided you cite the original source.</p>
+
+<h3 id="using-the-names">Using the Names</h3>
+
+<p>The names “Software Carpentry” and “Data Carpentry”
+and their respective logos
+are all trademarked.
+You may only call a workshop a Software Carpentry or Data Carpentry workshop if:</p>
+
+<ul>
+  <li>it covers the core topics,</li>
+  <li>at least one instructor is certified,</li>
+  <li>you run our standardized pre- and post-workshop assessments and ensure everyone participates, and</li>
+  <li>you send us summary information about attendees (at a minimum, the number of people who attended).</li>
+</ul>
+
+<h3 id="whats-core">What’s Core?</h3>
+
+<p>A Software Carpentry workshop must include lessons on version control (e.g. git), the shell,
+and a programming language (e.g. R or Python).</p>
+
+<p>A Data Carpentry workshop must include a Data Carpentry lesson on data organization and three
+other modules in the same domain from the Data Carpentry curriculum.</p>
+
+<p>Within these guidelines, there is flexibility in which episodes of the lesson you cover,
+which exercises you use, and whether you include optional materials (e.g. callouts) and
+optional episodes.</p>
+
+<h3 id="who-can-teach-what">Who Can Teach What</h3>
+
+<p>As of March 2017, a trained instructor can teach curricula for either
+Software Carpentry or Data Carpentry and are no longer required to certify separately for each:
+see the description of <a href="../checkout/">the instructor checkout procedure</a>
+for details.</p>
+
+<h3 id="setting-up">Setting Up</h3>
+
+<p>In order to communicate with learners,
+and to help us keep track of who’s taught what and where,
+each workshop’s instructors create a one-page website with information about their workshop.
+Once that has been created,
+the host or lead instructor sends its URL to
+the <a href="mailto:admin@software-carpentry.org">workshop coordinator</a>,
+who adds it to our records.
+The workshop will show up on our websites shortly thereafter.</p>
+
+<blockquote class="challenge">
+  <h2 id="practice-with-swc-or-dc-infrastructure">Practice With SWC or DC Infrastructure</h2>
+
+  <p>Go to the <a href="https://github.com/carpentries/workshop-template">workshop template repository</a>
+and follow the directions to create a workshop website using your local location and today’s date.
+Put the link for your workshop website into the Etherpad.</p>
+
+  <p>This exercise should take about 25 minutes.</p>
+</blockquote>
+
+<blockquote class="challenge">
+  <h2 id="question-and-answer">Question and Answer</h2>
+
+  <p>What questions do you have about running and teaching at a workshop? Talk with a partner and
+enter your questions into the Etherpad. At this time we will also return to discuss questions remaining from the beginning of the day.</p>
+
+  <p>Leave about 10 minutes for this discussion.</p>
+</blockquote>
+
+<h2 id="a-culture-of-contribution">A Culture of Contribution</h2>
+
+<p>In the same way that we hope to promote a
+culture of openness, sharing,
+and reproducibility in science and research through training researchers with
+the tools they need, the
+Carpentry organizations themselves aim to be open, collaborative, and
+based on best practices.  We want to draw together the collective expertise of
+our teaching community to create collaborative lessons, share other materials,
+and improve the lessons via “bug fixes” as we go along.</p>
+
+<blockquote class="callout">
+  <h2 id="lesson-incubation">Lesson Incubation</h2>
+
+  <p>Maybe this instructor training has inspired you to go home and write your
+own fantastic lesson!  If you’d like to model it after the Software and
+Data Carpentry lesson format, you can find a template and instructions in <a href="https://github.com/carpentries/lesson-example">the Carpentries lesson example repository</a>.</p>
+</blockquote>
+
+<blockquote class="callout">
+  <h2 id="many-ways-to-contribute">Many Ways to Contribute</h2>
+
+  <p>We recognize that the medium of GitHub may be restrictive to those
+who wish to contribute to our lessons.  We are always searching for
+ways to make the process more friendly to all, whether that be
+contribution training, or alternative routes to contribution.  If you
+have any ideas how we might make contribution more contributor-friendly,
+please let us know.</p>
+</blockquote>
+
+<p>Being part of a friendly, open discussion, is of equal or greater importance
+to the community than submitting the perfect lesson change.  The
+<a href="../checkout/">checkout process</a> to become a certified instructor will be
+one way to start connecting to the community and find which area will allow you
+to contribute best.</p>
+
+
+<blockquote class="keypoints">
+  <h2>Key Points</h2>
+  <ul>
+    
+    <li><p>Carpentry materials are all openly licensed, but Software and Data Carpentry names and logos are trademarked.</p>
+</li>
+    
+    <li><p>Carpentry workshops must cover core concepts, have at least one certified instructor, use our pre- and post-workshop surveys and report attendance information.</p>
+</li>
+    
+  </ul>
+</blockquote>
+
+</article>
+
+<div class="row">
+  <div class="col-xs-1">
+    <h3 class="text-left">
+      
+      <a href="../20-checkout/index.html"><span class="glyphicon glyphicon-menu-left" aria-hidden="true"></span><span class="sr-only">previous episode</span></a>
+      
+    </h3>
+  </div>
+  <div class="col-xs-10">
+    
+  </div>
+  <div class="col-xs-1">
+    <h3 class="text-right">
+      
+      <a href="../22-coffee/index.html"><span class="glyphicon glyphicon-menu-right" aria-hidden="true"></span><span class="sr-only">next episode</span></a>
+      
+    </h3>
+  </div>
+</div>
+
+
+      
+      
+<footer>
+  <div class="row">
+    <div class="col-md-6 copyright" align="left">
+	
+	Copyright &copy; 2018–2018
+	<a href="https://carpentries.org/">The Carpentries</a>
+	
+    </div>
+    <div class="col-md-6 help-links" align="right">
+	
+	<a href="https://github.com/data-lessons/instructor-training/edit/gh-pages/_episodes/21-carpentries.md">Edit on GitHub</a>
+	
+	/
+	<a href="https://github.com/data-lessons/instructor-training/blob/gh-pages/CONTRIBUTING.md">Contributing</a>
+	/
+	<a href="https://github.com/data-lessons/instructor-training/">Source</a>
+	/
+	<a href="https://github.com/data-lessons/instructor-training/blob/gh-pages/CITATION">Cite</a>
+	/
+	<a href="mailto:checkout@carpentries.org">Contact</a>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-12" align="center">
+      Using <a href="https://github.com/carpentries/styles/">The Carpentries style</a>
+      version <a href="https://github.com/carpentries/styles/releases/tag/v9.5.2">9.5.2</a>.
+    </div>
+  </div>
+</footer>
+
+      
+    </div>
+    
+<script src="../assets/js/jquery.min.js"></script>
+<script src="../assets/js/bootstrap.min.js"></script>
+<script src="../assets/js/lesson.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-37305346-2', 'auto');
+  ga('send', 'pageview');
+</script>
+
+  </body>
+</html>

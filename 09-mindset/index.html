@@ -1,0 +1,561 @@
+
+
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="last-modified" content="2018-11-12 18:47:17 +0000">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- meta "search-domain" used for google site search function google_search() -->
+    <meta name="search-domain" value="https://data-lessons.github.io/instructor-training">
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap.css" />
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap-theme.css" />
+    <link rel="stylesheet" type="text/css" href="../assets/css/lesson.css" />
+    <link rel="stylesheet" type="text/css" href="../assets/css/syntax.css" />
+
+    
+
+
+
+    <!-- Favicons for everyone -->
+    <link rel="apple-touch-icon-precomposed" sizes="57x57" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="60x60" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-60x60.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="76x76" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/apple-touch-icon-152x152.png" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-196x196.png" sizes="196x196" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="https://data-lessons.github.io/instructor-training/assets/favicons/cp/favicon-128.png" sizes="128x128" />
+    <meta name="application-name" content="The Carpentries - Instructor Training"/>
+    <meta name="msapplication-TileColor" content="#FFFFFF" />
+    <meta name="msapplication-TileImage" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-144x144.png" />
+    <meta name="msapplication-square70x70logo" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-70x70.png" />
+    <meta name="msapplication-square150x150logo" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-150x150.png" />
+    <meta name="msapplication-wide310x150logo" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-310x150.png" />
+    <meta name="msapplication-square310x310logo" content="https://data-lessons.github.io/instructor-training/assets/favicons/cp/mstile-310x310.png" />
+
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+	<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+    <title>Instructor Training: Mindset</title>
+    
+    <meta property="og:url" content="..//09-mindset/index.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Mindset" />
+<meta property="og:description" content="Lesson episode summary - keypoints?" />
+<meta property="og:image" content="http://christinalk.github.io/instructor-training/assets/img/swc-icon-blue.svg" />
+
+  </head>
+  <body>
+    <div class="container">
+      
+<nav class="navbar navbar-default">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+      
+      
+      <a href="https://carpentries.org/" class="pull-left">
+        <img class="navbar-logo" src="../assets/img/cp-logo-blue.svg" alt="The Carpentries logo" />
+      </a>
+      
+
+      
+      <a class="navbar-brand" href="../">Home</a>
+
+    </div>
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+
+	
+        <li><a href="../CODE_OF_CONDUCT.html">Code of Conduct</a></li>
+
+        
+	
+        <li><a href="../setup.html">Setup</a></li>
+
+        
+        <li class="dropdown">
+          <a href="../" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Episodes <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            
+            <li><a href="../01-welcome/index.html">Welcome</a></li>
+            
+            <li><a href="../02-practice-learning/index.html">Building Skill With Practice</a></li>
+            
+            <li><a href="../03-expertise/index.html">Expertise and Instruction</a></li>
+            
+            <li><a href="../04-coffee/index.html">Morning Coffee</a></li>
+            
+            <li><a href="../05-memory/index.html">Memory and Cognitive Load</a></li>
+            
+            <li><a href="../06-feedback/index.html">Building Skill With Feedback</a></li>
+            
+            <li><a href="../07-lunch/index.html">Lunch</a></li>
+            
+            <li><a href="../08-motivation/index.html">Motivation and Demotivation</a></li>
+            
+            <li><a href="../09-mindset/index.html">Mindset</a></li>
+            
+            <li><a href="../10-coffee/index.html">Afternoon Coffee</a></li>
+            
+            <li><a href="../11-practice-teaching/index.html">Teaching is a Skill</a></li>
+            
+            <li><a href="../12-homework/index.html">Wrap-Up and Homework for Tomorrow</a></li>
+            
+            <li><a href="../13-second-welcome/index.html">Welcome Back</a></li>
+            
+            <li><a href="../14-live/index.html">Live Coding is a Skill</a></li>
+            
+            <li><a href="../15-lesson-study/index.html">Preparing to Teach</a></li>
+            
+            <li><a href="../16-coffee/index.html">Morning Coffee</a></li>
+            
+            <li><a href="../17-performance/index.html">More Practice Live Coding</a></li>
+            
+            <li><a href="../18-management/index.html">Managing a Diverse Classroom</a></li>
+            
+            <li><a href="../19-lunch/index.html">Lunch</a></li>
+            
+            <li><a href="../20-checkout/index.html">Checkout Process</a></li>
+            
+            <li><a href="../21-carpentries/index.html">The Carpentries: How We Operate</a></li>
+            
+            <li><a href="../22-coffee/index.html">Afternoon Coffee</a></li>
+            
+            <li><a href="../23-introductions/index.html">Workshop Introductions</a></li>
+            
+            <li><a href="../24-practices/index.html">Putting It Together</a></li>
+            
+            <li><a href="../25-wrap-up/index.html">Wrapping Up</a></li>
+            
+	    <li role="separator" class="divider"></li>
+            <li><a href="../aio.html">All in one page (Beta)</a></li>
+          </ul>
+        </li>
+	
+
+	
+	
+        <li class="dropdown">
+          <a href="../" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Extras <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            <li><a href="../reference.html">Reference</a></li>
+            
+            <li><a href="../about/index.html">About</a></li>
+            
+            <li><a href="../checkout/index.html">Checkout Procedure</a></li>
+            
+            <li><a href="../demos_rubric/index.html">Suggested Rubric for Teaching Demonstrations</a></li>
+            
+            <li><a href="../figures/index.html">Figures</a></li>
+            
+            <li><a href="../glossary/index.html">Glossary</a></li>
+            
+            <li><a href="../guide/index.html">Instructor Notes</a></li>
+            
+            <li><a href="../icebreakers/index.html">Icebreakers</a></li>
+            
+            <li><a href="../members/index.html">Information for Member Organizations</a></li>
+            
+            <li><a href="../confirmation/">Registration Confirmation Page</a></li>
+            
+            <li><a href="../training_calendar/index.html">Instructor Training Calendar for Carpentries Members</a></li>
+            
+          </ul>
+        </li>
+	
+
+	
+        <li><a href="../LICENSE.html">License</a></li>
+	
+	<li><a href="https://github.com/data-lessons/instructor-training/edit/gh-pages/_episodes/09-mindset.md">Improve this page <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span></a></li>
+	
+      </ul>
+      <form class="navbar-form navbar-right" role="search" id="search" onsubmit="google_search(); return false;">
+        <div class="form-group">
+          <input type="text" id="google-search" placeholder="Search..." aria-label="Google site search">
+        </div>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<div class="row">
+  <div class="col-xs-1">
+    <h3 class="text-left">
+      
+      <a href="../08-motivation/index.html"><span class="glyphicon glyphicon-menu-left" aria-hidden="true"></span><span class="sr-only">previous episode</span></a>
+      
+    </h3>
+  </div>
+  <div class="col-xs-10">
+    
+    <h3 class="maintitle"><a href="../">Instructor Training</a></h3>
+    
+  </div>
+  <div class="col-xs-1">
+    <h3 class="text-right">
+      
+      <a href="../10-coffee/index.html"><span class="glyphicon glyphicon-menu-right" aria-hidden="true"></span><span class="sr-only">next episode</span></a>
+      
+    </h3>
+  </div>
+</div>
+
+<article>
+<div class="row">
+  <div class="col-md-1">
+  </div>
+  <div class="col-md-10">
+    <h1 class="maintitle">Mindset</h1>
+  </div>
+  <div class="col-md-1">
+  </div>
+</div>
+
+
+<blockquote class="objectives">
+  <h2>Overview</h2>
+
+  <div class="row">
+    <div class="col-md-3">
+      <strong>Teaching:</strong> 20 min
+      <br/>
+      <strong>Exercises:</strong> 20 min
+    </div>
+    <div class="col-md-9">
+      <strong>Questions</strong>
+      <ul>
+	
+	<li><p>How does mindset influence learning?</p>
+</li>
+	
+	<li><p>How should we praise our learners?</p>
+</li>
+	
+	<li><p>How should we talk about errors?</p>
+</li>
+	
+	<li><p>What are successful habits of lifelong learners?</p>
+</li>
+	
+      </ul>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+    </div>
+    <div class="col-md-9">
+      <strong>Objectives</strong>
+      <ul>
+	
+	<li><p>Explain the difference between fixed and growth mindset and its implications for classroom performance.</p>
+</li>
+	
+	<li><p>Develop strategies for giving effort-based and improvement-based praise.</p>
+</li>
+	
+	<li><p>Respond positively to learner errors.</p>
+</li>
+	
+	<li><p>Model habits of lifelong learners.</p>
+</li>
+	
+      </ul>
+    </div>
+  </div>
+
+</blockquote>
+
+<h2 id="the-importance-of-mindset">The Importance of Mindset</h2>
+
+<p>Do you believe that you’re just not good at math? Or maybe you’re not artistic? Not good at sports? If any of these
+sound like you, you probably have a fixed mindset when it comes to mathematical, artistic and/or athletic ability.</p>
+
+<p>Carol Dweck, now a professor of Psychology at Stanford University, has conducted decades of research focused on understanding
+people’s attitudes towards ability, our beliefs about whether ability is ingrained or developed, and how those beliefs
+affect our perseverance in learning. She’s discovered that, in any given area, people tend to have either a fixed mindset - believing that
+someone’s ability in that area is intrinsic, you’re either born with it or you’re not - or a growth mindset - believing that, with enough effort,
+almost anyone can learn almost anything. (She’s written a very accessible popularized <a href="http://www.worldcat.org/title/mindset-the-new-psychology-of-success/oclc/58546262">summary</a> of her findings. There’s also a <a href="https://www.cardiffschools.com/cms/lib/CA01000801/Centricity/Domain/87/boosting_achievement_dweck.pdf">short summary</a> available.)</p>
+
+<p>People with a fixed mindset tend to avoid effort and to give up when faced with failure or challenge. They also
+tend to take fewer risks, be less likely to take an opportunity to learn something new and to feel best about themselves when they perform flawlessly.
+In contrast, people with a growth mindset tend to actively seek challenges and to work harder when faced with failure. They regularly take risks and
+take advantage of opportunities for learning new skills. In fact, initial difficulties in a topic make them more interested and motivated to learn!</p>
+
+<p>People who believe that ability is intrinsic view every situation as a test. A failure indicates that they don’t have the natural ability they need
+to succeed. Thus, students with a fixed-mindset will <em>decrease</em> their study time after receiving a poor exam score, because they see this score as a
+judgement that they aren’t good at that subject and shouldn’t waste their time trying. In the same situation, a growth-mindset student will increase 
+the amount of time that
+they study, seeing the poor score as an indication that they need to try harder to improve in that area.</p>
+
+<p>Their attitude towards failure leads fixed-mindset people to avoid situations where they will be required to perform. They will not volunteer to answer
+questions in class or to demonstrate a sports technique to their team. This tendency prevents fixed-mindset people from using opportunities to practice
+and receive feedback, which, <a href="../02-practice-learning/">as we’ve discussed</a>, is essential to learning.</p>
+
+<blockquote class="challenge">
+  <h2 id="does-mindset-matter">Does Mindset matter?</h2>
+  <p>Think: What kind of mindset do you have about different areas? Is there anything you believe you are “not naturally
+talented” at? Mindset often varies in different areas – someone might have a fixed mindset with respect to artistic 
+ability, but a growth mindset with respect to computing skill. Then, think about your learners. How might a learner’s<br />
+mindset about computational skill influence their learning in a workshop setting?</p>
+
+  <p>Pair: Discuss your thoughts about the influence of mindset in a workshop. Try to come up with a few different ways or
+situations in which mindset might be relevant.</p>
+
+  <p>Share: A few thoughts in the etherpad (or go around the room and discuss)</p>
+
+  <p>This exercise should take about 5 minutes.</p>
+</blockquote>
+
+<p>If you recognize aspects of the fixed mindset in yourself, don’t panic! Like everything else, a growth mindset can be learned. We’re going to talk about some
+strategies that will help you promote a growth mindset in your learners and yourself.</p>
+
+<h2 id="praise-influences-mindset">Praise Influences Mindset</h2>
+
+<p>The way in which we praise learners has an important impact on their mindset development.
+<a href="http://www.ascd.org/publications/educational-leadership/oct07/vol65/num02/The-Perils-and-Promises-of-Praise.aspx">Carol Dweck’s research</a>
+investigated three types of praise: performance-based, effort-based and improvement-based, and looked at how these
+types of praise influence learner’s mindsets.</p>
+
+<p>We’re most used to hearing performance-based praise. This sort of praise focuses on outcomes and implies that the
+outcome (for example, getting a correct answer) is the most important part of the task. It is often (but not always)
+combined with language that explicitly or implicitly supports the “intrinsic” model of competence. For example, “You
+did a great job! You must be very smart.”</p>
+
+<p>Effort-based praise focuses on the learner’s hard work. For example, “You did a good job, you must have worked very hard.”
+Exposing learners frequently to this type of praise helps them to transition from a fixed mindset to a growth mindset by
+changing their perception of effort. For fixed-mindset people, if something doesn’t come easy to you, it means that you
+don’t have natural ability and shouldn’t bother. People with a growth mindset are much more likely to persevere in the face of challenge
+and accomplish their goals.</p>
+
+<p>Improvement-based praise is related to praise based on effort, but explicitly draws a learner’s attention to the progress they’ve made.
+For example, “You’re doing so much better at this than last time, you must have worked very hard.” This helps reinforce a growth-mindset by
+highlighting our ability to improve with effort.</p>
+
+<blockquote class="challenge">
+  <h2 id="choosing-our-praises">Choosing our Praises</h2>
+  <p>Since we’re so used to being praised for our performance, it can be challenging to change the way we praise our learners. Which of these
+are examples of performance-based, effort-based, or improvement-based praise?</p>
+
+  <ul>
+    <li>I like the way you tried a couple of different strategies to solve that problem.</li>
+    <li>You’re getting really good at that. Keep up the hard work!</li>
+    <li>You’re really talented.</li>
+    <li>That was a hard problem. You didn’t get the right answer, but look at how much you learned trying to solve it!</li>
+  </ul>
+
+  <blockquote class="solution">
+    <h2 id="solution">Solution</h2>
+    <ul>
+      <li>Effort-based.</li>
+      <li>Improvement-based.</li>
+      <li>Performance-based.</li>
+      <li>Improvement-based.</li>
+    </ul>
+  </blockquote>
+</blockquote>
+
+<h2 id="errors-are-essential-to-learning">Errors are Essential to Learning</h2>
+
+<blockquote class="quotation">
+  <p>The typos are the pedagogy.<br />
+— Emily Jane McTavish</p>
+</blockquote>
+
+<p>One of the barriers to learning is avoidance of making errors. Errors are associated with negative emotions, which leads to learners being 
+fearful of making them. <em>Error framing</em> encourages learners to understand that making errors provides valuable learning opportunities instead 
+of having negative consequences. For example, the <a href="http://www.worldcat.org/title/language-acquisition-made-practical-field-methods-for-language-learners/oclc/935845446?referer=di&amp;ht=edition">Language Acquisition Made Practical</a> (LAMP)
+system for learning language encourages learners to develop phrases and try them in a variety of social situations with native speakers. By 
+being willing to make mistakes, LAMP learners receive useful feedback from native speakers in real-world social situations. Error framing has 
+shown to be useful in learning complex tasks such as programming. In one study, Steele-Johnson showed that error framing showed
+<a href="https://www.ncbi.nlm.nih.gov/pubmed/24617273">positive effects on metacognition and self-efficacy</a>.</p>
+
+<p>How can we incorporate error framing into our lessons? We need to reduce the negative emotions associated with errors, instead casting errors
+as a “<a href="https://www.researchgate.net/publication/292881989_Enhancing_firm_performance_and_innovativeness_through_error_management_culture">natural part of learning</a>”. 
+Sharing experiences of learning from errors can encourage learners to adopt a growth-mindset. Associating improvement-based praise with errors
+can also encourage positive emotions associated with making errors in learning. Finally, the use of 
+<a href="../14-live/">participatory live coding</a> as the focus for teaching allows for instructors to model how errors can be positively 
+framed and the process for overcoming them.</p>
+
+<blockquote class="challenge">
+  <h2 id="helping-learners-learn-from-mistakes">Helping Learners Learn From Mistakes</h2>
+  <p>A learner at your workshop asks for your help with an exercise and shows you their attempt at solving it. You see they’ve made an error
+that shows they misunderstand something fundamental about the lesson (for example, in the shell lesson, they forgot to put a space between 
+<code class="highlighter-rouge">ls</code> and the name of the directory they are looking at). What would you say to the learner?</p>
+
+  <p>In the Etherpad, describe the error your learner has made and how you would respond.</p>
+
+  <p>This exercise and discussion should take about 5 minutes.</p>
+</blockquote>
+
+<h2 id="perseverance-predicts-success">Perseverance Predicts Success</h2>
+
+<p>Angela Duckworth, a Psychology professor from University of Pennsylvania, suggests that something called <em>grit</em> is an essential trait in
+learning. Grit can be defined as <a href="https://www.dropbox.com/s/cvg1mbz0xrfx25l/DuckworthGross2014.pdf">perseverance and passion in the face of difficulty towards a defined long term goal</a>. 
+Learners with grit are willing to fail in their pursuit if they feel that it gets them closer to their goal. Learning and recovering
+from failure is an essential skill in many fields. Learners with grit have shown to have a higher degree of success later on in
+life. However, grit is not an innate trait; there is much evidence that suggests that grit is a trait that can be learned and instilled in
+learners.</p>
+
+<p>There are many ways we can help our learners attain grit.</p>
+
+<ul>
+  <li><em>Modeling resilience by sharing experiences of struggle</em>. Sharing your own experiences of having difficulty learning certain computing 
+concepts may help learners understand that the process of learning can be difficult. Sharing failures that were learning experiences may aid in
+modeling resilience.</li>
+  <li><em>Promoting Perseverance</em>. Part of grit is being able to push through even when things are difficult. Improvement-based praise is an 
+important motivating tool to promote perseverance.</li>
+  <li><em>Sharing Passion</em>. Talking about why you persist in working in your field despite the difficulties and challenges is another way to instill
+grit.</li>
+  <li><em>Emphasizing Long-Term Goals</em>. Showing the effects of learning the concepts in terms of learners’ individual long-term goals can instill 
+passion and drive for learning despite the difficulties of the topic.</li>
+</ul>
+
+<blockquote class="challenge">
+  <h2 id="how-are-you-gritty-optional">How Are You Gritty? (Optional)</h2>
+
+  <p>A <a href="../08-motivation/#overcoming-imposter-syndrome">previous exercise</a> asked you to think of a time when learning something was difficult for you, or
+you made a mistake that seemed silly or embarrassing.</p>
+
+  <p>How did you motivate yourself to continue learning? How did it feel to persist in the face of challenge?
+How do you feel now about your capabilities in this area?</p>
+
+  <p>In the Etherpad, describe how you could use this story to illustrate the importance of grit for your learners.</p>
+
+  <p>This exercise should take about 5 minutes.</p>
+</blockquote>
+
+<h2 id="habits-of-lifelong-learners">Habits of Lifelong Learners</h2>
+
+<p>Surviving the job market nowadays requires the ability to be a lifelong learner, in order to learn and adapt to new skills that may 
+be required by employers. Many of these positions can be described as <em>Knowledge Work</em>, work that requires 
+<a href="http://doi.wiley.com/10.1002/kpm.378">“non-routine” problem solving</a>. Knowledge workers need to be capable of what Cal
+Newport calls “<a href="http://calnewport.com/books/deep-work/">deep work</a>”: defined as the “ability to focus intensely on cognitively 
+demanding tasks”.</p>
+
+<p>Lifelong learning arises from those who have the growth mindset. Both grit and 
+<a href="https://blog.udacity.com/2017/02/grit-yes-curiosity.html">curiosity</a> have been identified as 
+<a href="https://www.enterrasolutions.com/lifelong-learners-embrace-curiosity-grit/">success factors in lifelong learning</a>. 
+Often, the process of learning is a difficult journey. By modeling “gritty” behavior and how it has helped us achieve 
+long-term goals, we can foster a “learn-it-all” rather than a “know-it-all” attitude in learners.</p>
+
+<p>Emphasizing the role of <a href="https://en.wikiversity.org/wiki/Learning_theories_in_practice/Help-seeking">help-seeking behavior in the lifelong learning process</a> 
+is important, as it is a critical skill of lifelong learners. Encouraging learners to seek help can be difficult when societal norms view 
+seeking help as “stigmatizing, self-threatening behavior”. This view of asking help as a stigma can be especially 
+<a href="https://www.ncbi.nlm.nih.gov/pubmed/15737222">prevalent in male learners</a>. Because of this, we need to reframe help-seeking behavior as a 
+positive behavior to cope with difficulties. Part of this reframing can be modeled by instructors emphasizing that they are also lifelong learners 
+and by admitting the limits of their knowledge. Emphasizing that one’s cohort is a powerful source of help is important to establishing a 
+positive learning community.</p>
+
+
+
+<blockquote class="keypoints">
+  <h2>Key Points</h2>
+  <ul>
+    
+    <li><p>Growth mindset and grit promote learning by making effort a positive thing.</p>
+</li>
+    
+    <li><p>Presenting errors as essential to the learning process helps learners learn from their mistakes.</p>
+</li>
+    
+    <li><p>Successful lifelong learners aren’t embarassed to ask for help.</p>
+</li>
+    
+  </ul>
+</blockquote>
+
+</article>
+
+<div class="row">
+  <div class="col-xs-1">
+    <h3 class="text-left">
+      
+      <a href="../08-motivation/index.html"><span class="glyphicon glyphicon-menu-left" aria-hidden="true"></span><span class="sr-only">previous episode</span></a>
+      
+    </h3>
+  </div>
+  <div class="col-xs-10">
+    
+  </div>
+  <div class="col-xs-1">
+    <h3 class="text-right">
+      
+      <a href="../10-coffee/index.html"><span class="glyphicon glyphicon-menu-right" aria-hidden="true"></span><span class="sr-only">next episode</span></a>
+      
+    </h3>
+  </div>
+</div>
+
+
+      
+      
+<footer>
+  <div class="row">
+    <div class="col-md-6 copyright" align="left">
+	
+	Copyright &copy; 2018–2018
+	<a href="https://carpentries.org/">The Carpentries</a>
+	
+    </div>
+    <div class="col-md-6 help-links" align="right">
+	
+	<a href="https://github.com/data-lessons/instructor-training/edit/gh-pages/_episodes/09-mindset.md">Edit on GitHub</a>
+	
+	/
+	<a href="https://github.com/data-lessons/instructor-training/blob/gh-pages/CONTRIBUTING.md">Contributing</a>
+	/
+	<a href="https://github.com/data-lessons/instructor-training/">Source</a>
+	/
+	<a href="https://github.com/data-lessons/instructor-training/blob/gh-pages/CITATION">Cite</a>
+	/
+	<a href="mailto:checkout@carpentries.org">Contact</a>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-12" align="center">
+      Using <a href="https://github.com/carpentries/styles/">The Carpentries style</a>
+      version <a href="https://github.com/carpentries/styles/releases/tag/v9.5.2">9.5.2</a>.
+    </div>
+  </div>
+</footer>
+
+      
+    </div>
+    
+<script src="../assets/js/jquery.min.js"></script>
+<script src="../assets/js/bootstrap.min.js"></script>
+<script src="../assets/js/lesson.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-37305346-2', 'auto');
+  ga('send', 'pageview');
+</script>
+
+  </body>
+</html>
